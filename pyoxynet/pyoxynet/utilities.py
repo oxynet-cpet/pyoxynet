@@ -209,7 +209,7 @@ def load_model(model='CNN'):
     """Loads one of the frozen pyoxynet models.
 
     Args:
-       model (str):  'CNN' (default), the convolutional network evaluated in Keir et al. (2026),
+       model (str):  'CNN' (default), the open version of the convolutional network in Keir et al. (2026),
           or 'LSTM', a recurrent network with LSTM and GRU layers.
 
     Returns:
