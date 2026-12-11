@@ -15,6 +15,9 @@ where those outputs cross. It can also generate synthetic tests.
 
 Everything runs on your machine. The models are frozen LiteRT files, so TensorFlow is not needed.
 
+Working in R? The [oxynet](https://github.com/oxynet-cpet/oxynet-r) package for R runs the same two
+threshold models and gives the same thresholds.
+
 ## Install
 
 ```sh
