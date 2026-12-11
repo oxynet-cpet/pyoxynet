@@ -17,11 +17,11 @@ the moderate, heavy and severe domains.
 
 ## Where each one came from
 
-**`cnn.tflite`**: the convolutional network evaluated in Keir, Zignoli, Iannetta, Mattioni
+**`cnn.tflite`**: the open version of the convolutional network in Keir, Zignoli, Iannetta, Mattioni
 Maturana and Murias, "AI-Driven Analysis of Cardiopulmonary Exercise Tests to Identify Gas
 Exchange and Ventilatory Thresholds", *Sports Medicine* (2026),
-[doi:10.1007/s40279-026-02403-w](https://doi.org/10.1007/s40279-026-02403-w). Oxynet's CNN,
-fine-tuned on ramp tests from the Murias lab. Committed to this repository as
+[doi:10.1007/s40279-026-02403-w](https://doi.org/10.1007/s40279-026-02403-w). It may differ from
+the one evaluated there. Oxynet's CNN, fine-tuned on ramp tests. Committed to this repository as
 `app/tf_lite_models/tfl_model.tflite` on 2024-02-22 (`7543769`) and last updated on 2024-03-04
 (`3bf4d0a`), the version copied here byte for byte.
 

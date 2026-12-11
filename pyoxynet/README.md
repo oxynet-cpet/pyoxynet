@@ -75,7 +75,7 @@ The columns `test_pyoxynet` reads:
 
 | `model=` | What it is | Paper |
 |---|---|---|
-| `'CNN'`, the default | Oxynet's convolutional network, fine-tuned on ramp tests from the Murias lab | Evaluated in Keir et al. (2026) |
+| `'CNN'`, the default | Oxynet's convolutional network, fine-tuned on ramp tests | The open version of the CNN in Keir et al. (2026), which may differ from the one evaluated there |
 | `'LSTM'` | A recurrent network: one LSTM and one GRU layer | Follows the recurrent approach of Zignoli et al. (2019); not evaluated on its own |
 
 ```python

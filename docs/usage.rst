@@ -93,8 +93,9 @@ The models
 ======================  ==============================================  ==========================================
 ``model=``              What it is                                      Paper
 ======================  ==============================================  ==========================================
-``'CNN'``, the default  Oxynet's convolutional network, fine-tuned on   Evaluated in Keir et al. (2026)
-                        ramp tests from the Murias lab
+``'CNN'``, the default  Oxynet's convolutional network, fine-tuned on   The open version of the CNN in Keir et al.
+                        ramp tests                                      (2026), which may differ from the one
+                                                                        evaluated there
 ``'LSTM'``              A recurrent network: one LSTM and one GRU       Follows the recurrent approach of Zignoli
                         layer                                           et al. (2019); not evaluated on its own
 ======================  ==============================================  ==========================================
@@ -119,8 +120,7 @@ The models
 * Both are research models, frozen as they are: they are not retrained.
 * Both take 40 one-second samples of VO2, VCO2, VE, PetO2 and PetCO2 and give three outputs.
 * The two can disagree by tens of seconds on the same test. On the bundled example the CNN
-  places VT1 and VT2 at 372 s and 550 s, the LSTM at 448 s and 628 s. The CNN is the one a paper
-  evaluated.
+  places VT1 and VT2 at 372 s and 550 s, the LSTM at 448 s and 628 s.
 * The evaluation in Keir et al. covered incremental tests in healthy individuals.
 * The domain outputs are what the network gives, not calibrated probabilities, and pyoxynet
   reports no confidence score.
@@ -134,7 +134,7 @@ Upgrading from 0.1.x
 * ``load_tf_model`` and ``load_tf_generator`` still work. They return the same objects as
   ``load_model`` and ``load_generator``, whose outputs also answer ``.numpy()``.
 * **The default model is a different network.** In 0.1.12, ``'CNN'`` loaded ``regressor``; in
-  1.0 it is the CNN evaluated in Keir et al. (2026). On the same file, 1.0 gives different
+  1.0 it is the CNN described above. On the same file, 1.0 gives different
   thresholds than 0.1.12.
 * ``murias_lab``, ``AIS``, ``NSWIS``, ``TCN``, ``LSTMGRUModel`` and ``transformer`` were
   removed. Asking for one raises a ``ValueError`` that names the available models. The
