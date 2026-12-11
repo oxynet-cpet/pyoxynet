@@ -24,6 +24,9 @@ and severe exercise-intensity domains, and the two ventilatory thresholds (VT1 a
 outputs cross. It can also generate synthetic tests. Everything runs on your machine: the models
 are frozen LiteRT files, so TensorFlow is not needed.
 
+Working in R? The [oxynet](https://github.com/oxynet-cpet/oxynet-r) package for R runs the same two
+threshold models and gives the same thresholds.
+
 ## Looking for the hosted Oxynet API?
 
 This repository is pyoxynet, the open-source research package. The Oxynet platform is a separate,
