@@ -15,7 +15,7 @@ from oxynet_brand import BRAND, BRAND_ON_LIGHT, FONTS  # noqa: E402
 # -- Project -----------------------------------------------------------------
 
 project = 'pyoxynet'
-copyright = '2025, Andrea Zignoli'
+copyright = '2022-2026, Andrea Zignoli'
 author = 'Andrea Zignoli'
 
 # The version, from the installed package (Read the Docs installs it) or from pyproject.toml

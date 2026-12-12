@@ -1,8 +1,8 @@
 pyoxynet
 ========
 
-The open-source models from the Oxynet research papers, for cardiopulmonary exercise test (CPET)
-data. Give pyoxynet a test and it returns, second by second, the model's output for the moderate,
+Open research models for cardiopulmonary exercise test (CPET) data, built on the methods of the
+Oxynet papers. Give pyoxynet a test and it returns, second by second, the model's output for the moderate,
 heavy and severe exercise-intensity domains, and the two ventilatory thresholds (VT1 and VT2)
 where those outputs cross. It can also generate synthetic tests.
 

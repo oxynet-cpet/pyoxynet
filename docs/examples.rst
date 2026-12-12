@@ -51,7 +51,7 @@ ramp tests.
 The example tests
 -----------------
 
-The package includes 138 anonymised tests (88 ramp tests and 50 with a resting phase), each
+The package includes 138 example tests (88 ramp tests and 50 with a resting phase), each
 labelled with its thresholds.
 
 .. code-block:: python

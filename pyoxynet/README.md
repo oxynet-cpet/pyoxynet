@@ -8,8 +8,8 @@
 [![Python versions](https://img.shields.io/pypi/pyversions/pyoxynet)](https://pypi.org/project/pyoxynet/)
 [![Documentation](https://img.shields.io/readthedocs/pyoxynet/latest)](https://pyoxynet.readthedocs.io/en/latest/)
 
-The open-source models from the Oxynet research papers, for cardiopulmonary exercise test (CPET)
-data. Give pyoxynet a test and it returns, second by second, the model's output for the moderate,
+Open research models for cardiopulmonary exercise test (CPET) data, built on the methods of the
+Oxynet papers. Give pyoxynet a test and it returns, second by second, the model's output for the moderate,
 heavy and severe exercise-intensity domains, and the two ventilatory thresholds (VT1 and VT2)
 where those outputs cross. It can also generate synthetic tests.
 
@@ -78,7 +78,7 @@ The columns `test_pyoxynet` reads:
 
 | `model=` | What it is | Paper |
 |---|---|---|
-| `'CNN'`, the default | Oxynet's convolutional network, fine-tuned on ramp tests | The open version of the CNN in Keir et al. (2026), which may differ from the one evaluated there |
+| `'CNN'`, the default | A convolutional network, fine-tuned on ramp tests | The open version of the CNN in Keir et al. (2026), which may differ from the one evaluated there |
 | `'LSTM'` | A recurrent network: one LSTM and one GRU layer | Follows the recurrent approach of Zignoli et al. (2019); not evaluated on its own |
 
 ```python
@@ -92,9 +92,8 @@ out_df, thresholds = pyoxynet.test_pyoxynet(input_df=df, model='LSTM')
 
 Where each file came from is recorded in
 [models/README.md](https://github.com/oxynet-cpet/pyoxynet/blob/master/pyoxynet/pyoxynet/models/README.md).
-The models offered before 1.0.0 (`murias_lab`, `AIS`, `NSWIS`, `TCN`, `LSTMGRUModel`) were removed.
-Asking for one raises an error that names the available ones, and the earlier releases remain on
-PyPI. In 0.1.12, `'CNN'` loaded a different network (`regressor`), so 1.0 gives different
+The other models offered before 1.0.0 were removed. Asking for one raises an error that names the
+available ones. In 0.1.12, `'CNN'` loaded a different network (`regressor`), so 1.0 gives different
 thresholds than 0.1.12 on the same file.
 
 ## Synthetic and example tests
@@ -104,7 +103,7 @@ generator = pyoxynet.load_generator()
 df, info = pyoxynet.generate_CPET(generator)        # a synthetic ramp test
 out_df, thresholds = pyoxynet.test_pyoxynet(input_df=df)
 
-df, info = pyoxynet.draw_real_test()                # one of 138 anonymised example tests
+df, info = pyoxynet.draw_real_test()                # one of 138 example tests
 ```
 
 - `info['VT1']` and `info['VT2']` are the thresholds the test was generated or labelled with, in

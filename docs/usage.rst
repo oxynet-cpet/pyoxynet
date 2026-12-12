@@ -93,8 +93,8 @@ The models
 ======================  ==============================================  ==========================================
 ``model=``              What it is                                      Paper
 ======================  ==============================================  ==========================================
-``'CNN'``, the default  Oxynet's convolutional network, fine-tuned on   The open version of the CNN in Keir et al.
-                        ramp tests                                      (2026), which may differ from the one
+``'CNN'``, the default  A convolutional network, fine-tuned on ramp     The open version of the CNN in Keir et al.
+                        tests                                           (2026), which may differ from the one
                                                                         evaluated there
 ``'LSTM'``              A recurrent network: one LSTM and one GRU       Follows the recurrent approach of Zignoli
                         layer                                           et al. (2019); not evaluated on its own
@@ -136,22 +136,19 @@ Upgrading from 0.1.x
 * **The default model is a different network.** In 0.1.12, ``'CNN'`` loaded ``regressor``; in
   1.0 it is the CNN described above. On the same file, 1.0 gives different
   thresholds than 0.1.12.
-* ``murias_lab``, ``AIS``, ``NSWIS``, ``TCN``, ``LSTMGRUModel`` and ``transformer`` were
-  removed. Asking for one raises a ``ValueError`` that names the available models. The
-  earlier releases remain on PyPI.
+* The other models offered before 1.0 were removed. Asking for one raises a ``ValueError``
+  that names the available models.
 * ``load_explainer`` and ``compute_shap`` were removed. They expected a 6-input Keras model,
   which no model shipped since the move to 5 inputs has been.
 * The ``[tflite]`` and ``[full]`` extras are gone: the base install runs everything.
 * Since 1.0.2, ``generate_CPET`` and ``draw_real_test`` return their labels as numbers, not
   strings, and print nothing unless ``verbose=True``.
-* Since 1.1.0, the format names ``Test`` detects describe how a file is read, not where it
-  came from: for example ``csv_nom_banner`` (was ``mourot_cardiac``), ``csv_german_underscore``
-  (``unisbz``), ``cortex_csv_german`` (``cortex_bruce``) and ``pnoe_csv`` (``rowing_ben``). Code
-  comparing ``Test.metabolimeter`` with an old name needs the new one.
+* Since 1.1.0, the format names ``Test`` detects describe how a file is read, for example
+  ``csv_nom_banner``, ``csv_german_underscore``, ``cortex_csv_german`` and ``pnoe_csv``. Code
+  comparing ``Test.metabolimeter`` with a name from before 1.1.0 needs the new one.
 * Since 1.1.0, ``load_canonical_json_data`` loads a breath-by-breath JSON record, and the
-  sample record is ``test/canonical_json_test.json``. The 1.0 names,
-  ``load_exercise_threshold_app_data`` and ``test/exercise_threshold_app_test.json``, still
-  work until 2.0; the function warns that it is deprecated.
+  sample record is ``test/canonical_json_test.json``. The 1.0 function and sample-file names
+  still work until 2.0; the function warns that it is deprecated.
 
 Citing
 ------

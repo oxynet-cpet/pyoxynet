@@ -350,7 +350,7 @@ def _breath_by_breath(df, duration):
 
 
 def draw_real_test(resting='random', index=None, noise=True, verbose=False):
-    """Draw one of the 138 bundled example tests: anonymised real tests with labelled thresholds
+    """Draw one of the 138 bundled example tests: real tests with labelled thresholds
 
     Parameters:
         resting (bool or 'random') : a test with a resting phase (50 of them) or a ramp test (88)
