@@ -32,9 +32,8 @@ A change that also touches the website is one PR here and one there, each merged
 - **Nothing flows in from the hosted service:** no production weights, parser, parser fixes
   or analyses. Polishing pyoxynet means making its own code install and run, not making it
   more like the service.
-- **The bundled test recordings are anonymised and cleared for public release** (maintainer,
-  2026-10-28; the orchestration repo's `docs/pyoxynet-assessment.md`, section 1): never propose
-  withdrawing them. Ask before adding any other recording.
+- **The bundled test recordings are the maintainer's decision** (2026-10-28): never propose
+  withdrawing them, and never add or change a recording without the maintainer's go.
 - **Citations come from Crossref, PubMed or this repository's docs**, never from memory.
 - **Words:** no em dashes in anything a user reads; never a confidence percentage; oscillatory
   ventilation, wherever it is mentioned, is beta (one heart-failure cohort, transportability

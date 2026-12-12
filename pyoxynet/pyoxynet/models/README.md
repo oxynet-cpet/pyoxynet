@@ -21,7 +21,7 @@ the moderate, heavy and severe domains.
 Maturana and Murias, "AI-Driven Analysis of Cardiopulmonary Exercise Tests to Identify Gas
 Exchange and Ventilatory Thresholds", *Sports Medicine* (2026),
 [doi:10.1007/s40279-026-02403-w](https://doi.org/10.1007/s40279-026-02403-w). It may differ from
-the one evaluated there. Oxynet's CNN, fine-tuned on ramp tests. Committed to this repository as
+the one evaluated there. A CNN, fine-tuned on ramp tests. Committed to this repository as
 `app/tf_lite_models/tfl_model.tflite` on 2024-02-22 (`7543769`) and last updated on 2024-03-04
 (`3bf4d0a`), the version copied here byte for byte.
 
@@ -65,7 +65,6 @@ weights.
 
 ## Removed in 1.0.0
 
-`regressor` (the CNN `load_tf_model` returned by default up to 0.1.12), `murias_lab`, `AIS`,
-`NSWIS`, `TCN`, `LSTMGRUModel` and `transformer`. They remain in this repository's history and
-in the earlier releases on PyPI. Asking for one by name raises an error that lists the models
-available now.
+`regressor` (the CNN `load_tf_model` returned by default up to 0.1.12) and the other models
+offered before 1.0.0. Asking for one by name raises an error that lists the models available
+now.
