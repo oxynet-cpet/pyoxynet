@@ -5,7 +5,7 @@ import zipfile
 names = zipfile.ZipFile(sys.argv[1]).namelist()
 models = sorted(n for n in names if n.startswith('pyoxynet/models/') and n.endswith('.tflite'))
 examples = [n for n in names if '/data_test/' in n and '_real_test_' in n]
-junk = [n for n in names if '__pycache__' in n or n.endswith('.DS_Store')]
+junk = [n for n in names if '__pycache__' in n or n.endswith(('.DS_Store', '.pickle'))]
 print(f'{len(names)} files, models {models}, {len(examples)} example tests')
 
 assert models == ['pyoxynet/models/cnn.tflite', 'pyoxynet/models/generator.tflite',

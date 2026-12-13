@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyoxynet"
-version = "1.1.2"
+version = "1.1.3"
 description = "Open research models for cardiopulmonary exercise test (CPET) data: exercise intensity domains, ventilatory thresholds and synthetic tests"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -52,7 +52,7 @@ packages = ["pyoxynet", "pyoxynet.data_test", "pyoxynet.test"]
 
 [tool.setuptools.package-data]
 pyoxynet = ["models/*.tflite"]
-"pyoxynet.data_test" = ["*.csv", "*.pickle"]
+"pyoxynet.data_test" = ["*.csv"]
 "pyoxynet.test" = ["*.json"]
 
 [tool.pytest.ini_options]
